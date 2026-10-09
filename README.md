@@ -27,7 +27,7 @@ The following **additional** features are implemented:
 
 - [ ] List anything else that you can get done to improve the app functionality!
 
-## Video Walkthrough
+BitFit Water Tracker Video.mp4
 
 Here's a walkthrough of implemented user stories:
 
